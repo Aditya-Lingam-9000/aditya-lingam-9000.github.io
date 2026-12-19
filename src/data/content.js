@@ -122,11 +122,23 @@ export const bio = [
     '.',
   ],
   [
-    'Beyond research challenges, I enjoy building applied AI systems. I received a ',
+    'Beyond research challenges, I enjoy building applied AI systems and presenting my work. On 16 December 2026, I participated in three national finals on the same day at ',
+    { b: 'IIT Bombay' },
+    ': presenting GOOSE-M2F at ',
+    { b: "TechConnect'26 (ResCon 2026)" },
+    ', reaching the ',
+    { b: 'Top 14 Finalist' },
+    ' round at the ',
+    { b: 'TrueFoundry Forge-a-thon' },
+    ', and placing ',
+    { b: 'Top 8 (88/100)' },
+    ' in ',
+    { b: 'The India @ 71/100 Challenge' },
+    '. Previously, I received a ',
     { b: 'MacBook Pro Award' },
-    ' at the Build for Good Hackathon 2026 for Satyamev-Bot, a WhatsApp-based agentic RAG fact-checker, and was a ',
+    ' at the Build for Good Hackathon 2026 for Satyamev-Bot and was a ',
     { b: 'Top 10 Finalist' },
-    ' at Megathon 2026, IIIT Hyderabad, with SvaraAI, an accessibility-focused Android app.',
+    ' at Megathon 2026, IIIT Hyderabad, with SvaraAI.',
   ],
   [
     "I'm open to ", { b: 'research internships and collaborations' },
@@ -138,6 +150,9 @@ export const researchInterests = ['Computer Vision', 'Robust Deep Learning under
 
 // Newest first. Inline segments follow the same format as bio.
 export const news = [
+  { date: 'Dec 2026', parts: ['Presented the GOOSE-M2F research poster at ', { text: "TechConnect'26 (ResCon 2026), IIT Bombay", href: 'https://unstop.com/competitions/techconnect26-research-poster-presentation-competition-iit-bombay-1749312?lb=WbZfsVn&utm_medium=Share&utm_source=competitions&utm_campaign=Debrajm-2204' }, '.'] },
+  { date: 'Dec 2026', parts: ['Top 14 Finalist at the ', { text: 'TrueFoundry Forge-a-thon', href: 'https://techfest.org/competitions/forge-a-thon' }, ', Techfest IIT Bombay, with ', { text: 'Payment Run Guard', href: 'https://github.com/Aditya-Lingam-9000/payment-run-guard' }, '.'] },
+  { date: 'Dec 2026', parts: ['Placed Top 8 (88/100) under Maternal & Early Childhood Nutrition in ', { text: 'The India @ 71/100 Challenge', href: 'https://techfest.org/competitions/india71100' }, ', Techfest IIT Bombay, with Poshan Clock.'] },
   { date: 'Oct 2026', parts: ['Top 10 Finalist at ', { text: 'Megathon 2026, IIIT Hyderabad', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7516477167237763072/' }, ' for SvaraAI, an accessible Android dining assistant built on Bhashini.'] },
   { date: 'Oct 2026', parts: ['Ranked 33rd among 695 submissions in the ', 'WACV 2027 UPAR Challenge', ' (Track 2: Attribute-based Person Retrieval).'] },
   { date: 'Aug 2026', parts: ['Received the MacBook Pro Award at the ', { text: 'Build for Good Hackathon 2026', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7496968478638329856/' }, ', among the Top 34 of 3,000+ teams, for Satyamev-Bot.'] },
@@ -187,7 +202,35 @@ export const publications = [
       { label: 'arXiv', href: 'https://arxiv.org/abs/2606.15937' },
       { label: 'GitHub Repo', href: 'https://github.com/Aditya-Lingam-9000/GOOSE-M2F' },
       { label: 'Model', href: 'https://huggingface.co/XYZ9843/GOOSE-M2F' },
+      { label: "TechConnect'26", href: 'https://unstop.com/competitions/techconnect26-research-poster-presentation-competition-iit-bombay-1749312?lb=WbZfsVn&utm_medium=Share&utm_source=competitions&utm_campaign=Debrajm-2204' },
     ],
+    presentation: {
+      venue: "TechConnect'26 · ResCon 2026, IIT Bombay",
+      date: '16 Dec 2026',
+      note: 'Selected for the offline research poster presentation round at VMCC, IIT Bombay.',
+      poster: {
+        src: 'images/research/goose-m2f-poster.png',
+        alt: 'GOOSE-M2F research poster presented at TechConnect 2026, ResCon, IIT Bombay',
+        caption: 'Research Poster',
+      },
+      photos: [
+        {
+          src: 'images/research/rescon-poster-stand.jpg',
+          alt: 'Standing beside the GOOSE-M2F research poster at ResCon 2026, IIT Bombay',
+          caption: 'Poster session · VMCC',
+        },
+        {
+          src: 'images/research/rescon-presenting.jpg',
+          alt: 'Explaining the GOOSE-M2F architecture during the TechConnect 2026 poster evaluation',
+          caption: 'Methodology walkthrough',
+        },
+        {
+          src: 'images/research/rescon-standee.jpg',
+          alt: 'At the ResCon 2026 and TechConnect banner at VMCC, IIT Bombay',
+          caption: 'ResCon 2026 · IIT Bombay',
+        },
+      ],
+    },
   },
 ];
 
@@ -253,30 +296,94 @@ export const challenges = [
       { label: 'arXiv', href: 'https://arxiv.org/abs/2606.15937' },
       { label: 'GitHub Repo', href: 'https://github.com/Aditya-Lingam-9000/GOOSE-M2F' },
       { label: 'Model', href: 'https://huggingface.co/XYZ9843/GOOSE-M2F' },
+      { label: "TechConnect'26", href: 'https://unstop.com/competitions/techconnect26-research-poster-presentation-competition-iit-bombay-1749312?lb=WbZfsVn&utm_medium=Share&utm_source=competitions&utm_campaign=Debrajm-2204' },
     ],
+    presentation: {
+      venue: "TechConnect'26 · ResCon 2026, IIT Bombay",
+      date: '16 Dec 2026',
+      note: 'Selected for the offline research poster presentation round at VMCC, IIT Bombay.',
+      poster: {
+        src: 'images/research/goose-m2f-poster.png',
+        alt: 'GOOSE-M2F research poster presented at TechConnect 2026, ResCon, IIT Bombay',
+        caption: 'Research Poster',
+      },
+      photos: [
+        {
+          src: 'images/research/rescon-poster-stand.jpg',
+          alt: 'Standing beside the GOOSE-M2F research poster at ResCon 2026, IIT Bombay',
+          caption: 'Poster session · VMCC',
+        },
+        {
+          src: 'images/research/rescon-presenting.jpg',
+          alt: 'Explaining the GOOSE-M2F architecture during the TechConnect 2026 poster evaluation',
+          caption: 'Methodology walkthrough',
+        },
+        {
+          src: 'images/research/rescon-standee.jpg',
+          alt: 'At the ResCon 2026 and TechConnect banner at VMCC, IIT Bombay',
+          caption: 'ResCon 2026 · IIT Bombay',
+        },
+      ],
+    },
   },
 ];
 
 // Ranked results, in the order shown on the CV. `rank` + `suffix` drive the large ordinal; `context` is optional.
 export const rankings = [
   { rank: '3', suffix: 'rd', place: '3rd Place', event: 'ICRA 2026', badgeKind: 'robotics', name: 'GOOSE 2D Fine-Grained Semantic Segmentation Challenge', metric: '70.08% composite mIoU', note: 'attaining 70.08% official composite mIoU with GOOSE-M2F.' },
+  { prefix: 'Top ', rank: '8', place: 'Top 8 (88/100)', event: 'Techfest, IIT Bombay', badgeKind: 'medical', name: 'The India @ 71/100 Challenge', metric: '88 / 100', note: 'placed Top 8 under Maternal & Early Childhood Nutrition with Poshan Clock (2-member team).', href: 'https://techfest.org/competitions/india71100' },
+  { prefix: 'Top ', rank: '14', place: 'Top 14 Finalist', event: 'Techfest, IIT Bombay', badgeKind: 'vision', name: 'TrueFoundry Forge-a-thon', metric: 'Finalist', note: 'selected among the Top 14 finalists for Payment Run Guard, an approval-first supplier payment agent on TrueForge.', href: 'https://techfest.org/competitions/forge-a-thon' },
   { rank: '16', suffix: 'th', place: '16th Place', event: 'ECCV 2026', badgeKind: 'vision', name: 'MoCha Challenge', note: 'for cross-site Parkinsonian gait severity prediction using fused BiGRU/MoMask motion representations and biomechanical features.' },
   { rank: '18', suffix: 'th', place: '18th Place', event: 'Deep-Breath 2026 at MICCAI', badgeKind: 'medical', name: 'UUSIVC Challenge', note: 'for multi-organ ultrasound segmentation and diagnostic classification across B-mode images, CEUS clips, and echocardiography video.' },
   { rank: '33', suffix: 'rd', context: 'of 695 submissions', place: '33rd among 695 Submissions', event: 'WACV 2027', badgeKind: 'vision', name: 'UPAR Challenge', note: 'for cross-domain attribute-based person retrieval across real-world surveillance datasets.' },
 ];
 
-// Hackathon projects and awards.
+// Hackathon and competition projects (newest first).
 export const hackathons = [
   {
-    id: 'satyamev-bot',
-    award: 'MacBook Pro Award',
-    event: 'Build for Good Hackathon 2026',
-    date: 'Aug 2026',
-    title: 'Satyamev-Bot: WhatsApp-Based Agentic RAG Fact-Checker',
-    summary: 'Top 34 of 3,000+ teams nationwide. A WhatsApp-based agentic RAG fact-checker that verifies text, screenshot, and voice-note claims in 10 Indian languages plus English, returning a verdict, confidence score, and cited sources. Integrates Whisper ASR and Gemini Vision OCR with a LangChain agent using real-time web search; served via FastAPI and Twilio, containerized with Docker, and auto-deployed to Hugging Face Spaces with GitHub Actions.',
-    tags: ['Agentic RAG', 'LangChain', 'Whisper ASR', 'Gemini Vision OCR', 'FastAPI', 'Docker'],
-    link: { label: 'View Announcement', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7496968478638329856/' },
-    code: { label: 'GitHub Repo', href: 'https://github.com/Aditya-Lingam-9000/SATYAMEV-BOT' },
+    id: 'forge-a-thon-2026',
+    award: 'Top 14 Finalist',
+    event: 'TrueFoundry Forge-a-thon · Techfest, IIT Bombay',
+    date: '16 Dec 2026',
+    title: 'Payment Run Guard: Approval-First Agent on TrueForge',
+    summary: 'Built during the IIT Bombay finale (solo). An agent on TrueForge that validates weekly supplier invoices against purchase orders and goods receipts in exact decimal arithmetic, flags duplicates and bank-account-change fraud with file and row evidence, drafts vendor queries in dynamic sub-agents, and pauses for human approval before paying. Scored 13/13 (72/72 decisions) on live agent evaluations and 17/17 on blind rubric packs.',
+    tags: ['TrueForge', 'MCP Tools', 'Sub-Agents', 'Human-in-the-Loop', 'Python', 'uv'],
+    link: { label: 'Competition', href: 'https://techfest.org/competitions/forge-a-thon' },
+    code: { label: 'GitHub Repo', href: 'https://github.com/Aditya-Lingam-9000/payment-run-guard' },
+    media: [
+      {
+        src: 'images/achievements/forgeathon-presenting.jpg',
+        alt: 'Presenting Payment Run Guard during the TrueFoundry Forge-a-thon finale at IIT Bombay',
+        caption: 'Finale presentation · IIT Bombay',
+      },
+      {
+        src: 'images/achievements/forgeathon-brief.jpg',
+        alt: 'Payment Run Guard one-page technical brief presented at Forge-a-thon',
+        caption: 'Technical brief',
+      },
+    ],
+  },
+  {
+    id: 'india-71100-2026',
+    award: 'Top 8 · 88/100',
+    event: 'The India @ 71/100 Challenge · Techfest, IIT Bombay · Maternal & Early Child Nutrition',
+    date: '16 Dec 2026',
+    title: 'Poshan Clock: Closed-Loop Escalation for Child Nutrition',
+    summary: '2-member team (Team Leader, with Reddi Hema Sundara Veerababu). A closed-loop measurement audit and 7-day escalation workflow built inside existing Anganwadi and Poshan Tracker systems so every at-risk child receives a named owner, verified measurements, and timely medical follow-up.',
+    tags: ['Public Health Systems', 'Maternal & Child Nutrition', 'Policy Design', '2-Member Team'],
+    link: { label: 'Competition', href: 'https://techfest.org/competitions/india71100' },
+    media: [
+      {
+        src: 'images/achievements/india71100-team.jpg',
+        alt: 'Two-member team beside The India at 71/100 Challenge standee at Techfest, IIT Bombay',
+        caption: 'Team at IIT Bombay',
+      },
+      {
+        src: 'images/achievements/poshan-clock-handout.jpg',
+        alt: 'Poshan Clock policy and systems handout for Maternal and Early Childhood Nutrition',
+        caption: 'Poshan Clock handout',
+      },
+    ],
   },
   {
     id: 'megathon-2026',
@@ -288,6 +395,49 @@ export const hackathons = [
     tags: ['Android', 'Kotlin', 'Jetpack Compose', 'Bhashini', 'ML Kit OCR', 'Llama 3.3 70B'],
     link: { label: 'View Announcement', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7516477167237763072/' },
     code: { label: 'GitHub Repo', href: 'https://github.com/Aditya-Lingam-9000/SvaraAI' },
+  },
+  {
+    id: 'satyamev-bot',
+    award: 'MacBook Pro Award',
+    event: 'Build for Good Hackathon 2026',
+    date: 'Aug 2026',
+    title: 'Satyamev-Bot: WhatsApp-Based Agentic RAG Fact-Checker',
+    summary: 'Top 34 of 3,000+ teams nationwide. A WhatsApp-based agentic RAG fact-checker that verifies text, screenshot, and voice-note claims in 10 Indian languages plus English, returning a verdict, confidence score, and cited sources. Integrates Whisper ASR and Gemini Vision OCR with a LangChain agent using real-time web search; served via FastAPI and Twilio, containerized with Docker, and auto-deployed to Hugging Face Spaces with GitHub Actions.',
+    tags: ['Agentic RAG', 'LangChain', 'Whisper ASR', 'Gemini Vision OCR', 'FastAPI', 'Docker'],
+    link: { label: 'View Announcement', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7496968478638329856/' },
+    code: { label: 'GitHub Repo', href: 'https://github.com/Aditya-Lingam-9000/SATYAMEV-BOT' },
+  },
+];
+
+// Research poster presentations (shown on Achievements and linked to Research).
+export const presentations = [
+  {
+    id: 'techconnect-2026',
+    badge: "TechConnect'26",
+    badgeKind: 'robotics',
+    event: 'ResCon 2026 · IRCC & EnPoWER, IIT Bombay',
+    date: '16 Dec 2026',
+    title: 'GOOSE-M2F: Research Poster Presentation',
+    summary: 'Selected for the offline research poster presentation round at VMCC, IIT Bombay, presenting our ICRA 2026 GOOSE-M2F work on long-tailed semantic segmentation in unstructured outdoor terrain.',
+    link: { label: 'Unstop Event', href: 'https://unstop.com/competitions/techconnect26-research-poster-presentation-competition-iit-bombay-1749312?lb=WbZfsVn&utm_medium=Share&utm_source=competitions&utm_campaign=Debrajm-2204' },
+    secondary: { label: 'View on Research', to: '/research' },
+    media: [
+      {
+        src: 'images/research/goose-m2f-poster.png',
+        alt: 'GOOSE-M2F research poster presented at TechConnect 2026, IIT Bombay',
+        caption: 'Research Poster',
+      },
+      {
+        src: 'images/research/rescon-poster-stand.jpg',
+        alt: 'Standing beside the GOOSE-M2F research poster at ResCon 2026, IIT Bombay',
+        caption: 'Poster session · VMCC',
+      },
+      {
+        src: 'images/research/rescon-presenting.jpg',
+        alt: 'Explaining GOOSE-M2F methodology during the poster evaluation at IIT Bombay',
+        caption: 'Methodology walkthrough',
+      },
+    ],
   },
 ];
 

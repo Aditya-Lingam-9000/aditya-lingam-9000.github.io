@@ -63,6 +63,45 @@ function Figure({ figure, className = '' }) {
   );
 }
 
+function PublicationPresentation({ presentation }) {
+  if (!presentation) return null;
+  const items = [presentation.poster, ...(presentation.photos || [])].filter(Boolean);
+  return (
+    <div className="research-pres">
+      <div className="research-pres__head">
+        <span className="eyebrow eyebrow--accent">Poster Presentation</span>
+        <span className="eyebrow">{presentation.venue}</span>
+        <span className="meta tabular research-pres__date">{presentation.date}</span>
+      </div>
+      <p className="research-pres__note">{presentation.note}</p>
+      <div className="research-pres__grid">
+        {items.map((item) => {
+          const href = `${import.meta.env.BASE_URL}${item.src}`;
+          return (
+            <figure key={item.src} className="research-pres__item">
+              <a
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="research-pres__thumb"
+                aria-label={`Open full size: ${item.caption}`}
+              >
+                <img src={href} alt={item.alt} loading="lazy" />
+              </a>
+              <figcaption className="research-pres__cap">
+                <span className="eyebrow">{item.caption}</span>
+                <a href={href} target="_blank" rel="noopener noreferrer" className="research-figure__open">
+                  Open
+                </a>
+              </figcaption>
+            </figure>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
 function PublicationCard({ pub }) {
   const figure = PUB_FIGURES[pub.id];
   return (
@@ -82,6 +121,7 @@ function PublicationCard({ pub }) {
       </p>
       <p className="meta research-pub__venue">{pub.venue}</p>
       {figure && <Figure figure={figure} className="research-figure--pub" />}
+      <PublicationPresentation presentation={pub.presentation} />
     </article>
   );
 }

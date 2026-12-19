@@ -27,6 +27,7 @@ const GROUPS = [
   { selector: '.home-skills' },
   { selector: '.ach-ranks' },
   { selector: '.ach-hacks' },
+  { selector: '.ach-presentations' },
   { selector: '.footer__grid' },
 ];
 

@@ -214,6 +214,11 @@ export const publications = [
       },
       photos: [
         {
+          src: 'images/research/rescon-standee.jpg',
+          alt: 'At the ResCon 2026 and TechConnect banner at VMCC, IIT Bombay',
+          caption: 'ResCon 2026 · IIT Bombay',
+        },
+        {
           src: 'images/research/rescon-poster-stand.jpg',
           alt: 'Standing beside the GOOSE-M2F research poster at ResCon 2026, IIT Bombay',
           caption: 'Poster session · VMCC',
@@ -224,9 +229,9 @@ export const publications = [
           caption: 'Methodology walkthrough',
         },
         {
-          src: 'images/research/rescon-standee.jpg',
-          alt: 'At the ResCon 2026 and TechConnect banner at VMCC, IIT Bombay',
-          caption: 'ResCon 2026 · IIT Bombay',
+          src: 'images/research/rescon-professor.jpg',
+          alt: 'Explaining the GOOSE-M2F research poster to an evaluator at ResCon 2026, IIT Bombay',
+          caption: 'Poster evaluation',
         },
       ],
     },
@@ -307,6 +312,11 @@ export const challenges = [
       },
       photos: [
         {
+          src: 'images/research/rescon-standee.jpg',
+          alt: 'At the ResCon 2026 and TechConnect banner at VMCC, IIT Bombay',
+          caption: 'ResCon 2026 · IIT Bombay',
+        },
+        {
           src: 'images/research/rescon-poster-stand.jpg',
           alt: 'Standing beside the GOOSE-M2F research poster at ResCon 2026, IIT Bombay',
           caption: 'Poster session · VMCC',
@@ -317,9 +327,9 @@ export const challenges = [
           caption: 'Methodology walkthrough',
         },
         {
-          src: 'images/research/rescon-standee.jpg',
-          alt: 'At the ResCon 2026 and TechConnect banner at VMCC, IIT Bombay',
-          caption: 'ResCon 2026 · IIT Bombay',
+          src: 'images/research/rescon-professor.jpg',
+          alt: 'Explaining the GOOSE-M2F research poster to an evaluator at ResCon 2026, IIT Bombay',
+          caption: 'Poster evaluation',
         },
       ],
     },
@@ -358,6 +368,11 @@ export const hackathons = [
         alt: 'Payment Run Guard one-page technical brief presented at Forge-a-thon',
         caption: 'Technical brief',
       },
+      {
+        src: 'images/achievements/forgeathon-board.jpg',
+        alt: 'TrueFoundry Forge-a-thon competition banner at Techfest, IIT Bombay',
+        caption: 'TrueFoundry Forge-a-thon · IIT Bombay',
+      },
     ],
   },
   {
@@ -370,14 +385,19 @@ export const hackathons = [
     tags: ['Public Health Systems', 'Maternal & Child Nutrition', 'Policy Design', '2-Member Team'],
     media: [
       {
-        src: 'images/achievements/india71100-team.jpg',
-        alt: 'Two-member team beside The India at 71/100 Challenge standee at Techfest, IIT Bombay',
-        caption: 'Team at IIT Bombay',
-      },
-      {
         src: 'images/achievements/poshan-clock-handout.jpg',
         alt: 'Poshan Clock policy and systems handout for Maternal and Early Childhood Nutrition',
         caption: 'Poshan Clock handout',
+      },
+      {
+        src: 'images/achievements/india71100-ranklist.png',
+        alt: 'India at 71/100 leaderboard highlighting Team TM-1F8C4C04F3C with score 88/100 (Top 8)',
+        caption: 'Selection rank list · 88/100',
+      },
+      {
+        src: 'images/achievements/india71100-team.jpg',
+        alt: 'Two-member team beside The India at 71/100 Challenge standee at Techfest, IIT Bombay',
+        caption: 'Team at IIT Bombay',
       },
     ],
   },
@@ -423,6 +443,11 @@ export const presentations = [
         caption: 'Research Poster',
       },
       {
+        src: 'images/research/rescon-standee.jpg',
+        alt: 'At the ResCon 2026 and TechConnect banner at VMCC, IIT Bombay',
+        caption: 'ResCon 2026 · IIT Bombay',
+      },
+      {
         src: 'images/research/rescon-poster-stand.jpg',
         alt: 'Standing beside the GOOSE-M2F research poster at ResCon 2026, IIT Bombay',
         caption: 'Poster session · VMCC',
@@ -431,6 +456,11 @@ export const presentations = [
         src: 'images/research/rescon-presenting.jpg',
         alt: 'Explaining GOOSE-M2F methodology during the poster evaluation at IIT Bombay',
         caption: 'Methodology walkthrough',
+      },
+      {
+        src: 'images/research/rescon-professor.jpg',
+        alt: 'Explaining the GOOSE-M2F research poster to an evaluator at ResCon 2026, IIT Bombay',
+        caption: 'Poster evaluation',
       },
     ],
   },

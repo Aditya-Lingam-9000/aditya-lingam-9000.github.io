@@ -75,7 +75,7 @@ function PublicationPresentation({ presentation }) {
         <span className="meta tabular research-pres__date">{presentation.date}</span>
       </div>
       <p className="research-pres__note">{presentation.note}</p>
-      <Gallery items={items} title={presentation.venue} columns={4} />
+      <Gallery items={items} title={presentation.venue} previewCount={2} />
     </div>
   );
 }

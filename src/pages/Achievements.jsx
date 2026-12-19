@@ -37,7 +37,7 @@ function HackathonPanel({ item }) {
       <p className="eyebrow ach-hack__meta">{item.event}</p>
       <h3 className="ach-hack__title">{item.title}</h3>
       <p className="ach-hack__summary">{item.summary}</p>
-      <Gallery items={item.media} title={item.title} columns={2} />
+      <Gallery items={item.media} title={item.title} previewCount={2} />
       <ChipList items={item.tags} />
       {(item.link || item.code) && (
         <div className="ach-hack__link">
@@ -59,7 +59,7 @@ function PresentationPanel({ item }) {
       <p className="eyebrow ach-hack__meta">{item.event}</p>
       <h3 className="ach-hack__title">{item.title}</h3>
       <p className="ach-hack__summary">{item.summary}</p>
-      <Gallery items={item.media} title={item.title} columns={3} />
+      <Gallery items={item.media} title={item.title} previewCount={2} />
       {(item.link || item.secondary) && (
         <div className="ach-hack__link">
           {item.link && <ArrowLink to={item.link.href}>{item.link.label}</ArrowLink>}

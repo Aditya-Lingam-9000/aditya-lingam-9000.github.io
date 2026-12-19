@@ -4,7 +4,7 @@ import Icon from './Icons';
 import './Gallery.css';
 
 // Editorial image gallery strip + smooth sliding lightbox modal (keyboard, buttons, and mobile swipe).
-export default function Gallery({ items = [], title = 'Gallery', columns = 3 }) {
+export default function Gallery({ items = [], title = 'Gallery', previewCount = 2 }) {
   const [open, setOpen] = useState(false);
   const [index, setIndex] = useState(0);
   const [closing, setClosing] = useState(false);
@@ -14,6 +14,7 @@ export default function Gallery({ items = [], title = 'Gallery', columns = 3 }) 
   const touchStartY = useRef(null);
 
   const count = items.length;
+  const previews = items.slice(0, previewCount);
   const resolveSrc = (src) => `${import.meta.env.BASE_URL}${src}`;
 
   const openAt = (i = 0) => {
@@ -91,8 +92,8 @@ export default function Gallery({ items = [], title = 'Gallery', columns = 3 }) 
         </button>
       </div>
 
-      <div className={`gallery__strip gallery__strip--${columns}`}>
-        {items.map((item, i) => {
+      <div className={`gallery__strip gallery__strip--${Math.min(previews.length, 3)}`}>
+        {previews.map((item, i) => {
           const src = resolveSrc(item.src);
           return (
             <figure key={item.src} className="gallery__card">
@@ -180,6 +181,23 @@ export default function Gallery({ items = [], title = 'Gallery', columns = 3 }) 
 
             <div className="gallery-modal__foot">
               <p className="gallery-modal__caption">{current.caption}</p>
+
+              {count > 1 && (
+                <div className="gallery-modal__mobile-nav">
+                  <button type="button" className="gallery-modal__mbtn" onClick={prev} aria-label="Previous image">
+                    <Icon name="chevronLeft" size={18} />
+                    <span>Prev</span>
+                  </button>
+                  <span className="gallery-modal__mcount tabular">
+                    {index + 1} / {count}
+                  </span>
+                  <button type="button" className="gallery-modal__mbtn" onClick={next} aria-label="Next image">
+                    <span>Next</span>
+                    <Icon name="chevronRight" size={18} />
+                  </button>
+                </div>
+              )}
+
               {count > 1 && (
                 <div className="gallery-modal__dots" role="tablist" aria-label="Select image">
                   {items.map((item, i) => (

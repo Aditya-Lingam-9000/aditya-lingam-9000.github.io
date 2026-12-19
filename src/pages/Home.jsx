@@ -1,6 +1,5 @@
 import { Fragment } from 'react';
 import Icon from '../components/Icons';
-import CountUp from '../components/CountUp';
 import { ArrowLink, Badge, Button, ChipList, ExtLink, RichText, Section } from '../components/ui';
 import {
   bio,
@@ -13,7 +12,6 @@ import {
   researchInterests,
   selectedWork,
   skills,
-  stats,
 } from '../data/content';
 import './Home.css';
 
@@ -126,25 +124,6 @@ function Intro() {
   );
 }
 
-function Stats() {
-  return (
-    <div className="container home-stats-wrap">
-      <div className="home-stats">
-        <ul className="stat-row home-stats__row">
-          {stats.map((s) => (
-            <li key={s.label} className="stat home-stat">
-              <span className="stat__value">
-                <CountUp value={s.value} />
-              </span>
-              <span className="home-stat__label">{s.label}</span>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </div>
-  );
-}
-
 function Latest() {
   return (
     <Section num="02" label="Latest" title="Latest" id="latest" className="home-section--first">
@@ -241,7 +220,6 @@ export default function Home() {
   return (
     <>
       <Intro />
-      <Stats />
       <div className="container">
         <Latest />
         <SelectedWork />

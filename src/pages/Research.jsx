@@ -1,6 +1,7 @@
 import { useId, useState } from 'react';
 import { challenges, pages, profile, publications, researchDomains } from '../data/content';
 import { Authors, Badge, ChipList, ExtLink, LinkButtons, PageHeader, Section } from '../components/ui';
+import Gallery from '../components/Gallery';
 import './Research.css';
 
 // Real figures taken from each repo's README (see public/images/research/).
@@ -74,30 +75,7 @@ function PublicationPresentation({ presentation }) {
         <span className="meta tabular research-pres__date">{presentation.date}</span>
       </div>
       <p className="research-pres__note">{presentation.note}</p>
-      <div className="research-pres__grid">
-        {items.map((item) => {
-          const href = `${import.meta.env.BASE_URL}${item.src}`;
-          return (
-            <figure key={item.src} className="research-pres__item">
-              <a
-                href={href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="research-pres__thumb"
-                aria-label={`Open full size: ${item.caption}`}
-              >
-                <img src={href} alt={item.alt} loading="lazy" />
-              </a>
-              <figcaption className="research-pres__cap">
-                <span className="eyebrow">{item.caption}</span>
-                <a href={href} target="_blank" rel="noopener noreferrer" className="research-figure__open">
-                  Open
-                </a>
-              </figcaption>
-            </figure>
-          );
-        })}
-      </div>
+      <Gallery items={items} title={presentation.venue} columns={4} />
     </div>
   );
 }

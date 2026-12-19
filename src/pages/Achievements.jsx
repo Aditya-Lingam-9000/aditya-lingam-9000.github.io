@@ -1,4 +1,5 @@
 import CountUp from '../components/CountUp';
+import Gallery from '../components/Gallery';
 import { ArrowLink, Badge, ChipList, ExtLink, PageHeader, Section } from '../components/ui';
 import { hackathons, pages, presentations, rankings } from '../data/content';
 import './Achievements.css';
@@ -26,36 +27,6 @@ function RankTile({ item, lead }) {
   );
 }
 
-function MediaStrip({ items, columns = 2 }) {
-  if (!items?.length) return null;
-  return (
-    <div className={`ach-media ach-media--${columns}`}>
-      {items.map((m) => {
-        const href = `${import.meta.env.BASE_URL}${m.src}`;
-        return (
-          <figure key={m.src} className="ach-media__item">
-            <a
-              href={href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="ach-media__thumb"
-              aria-label={`Open full size: ${m.caption}`}
-            >
-              <img src={href} alt={m.alt} loading="lazy" />
-            </a>
-            <figcaption className="ach-media__cap">
-              <span className="eyebrow">{m.caption}</span>
-              <a href={href} target="_blank" rel="noopener noreferrer" className="ach-media__open">
-                Open
-              </a>
-            </figcaption>
-          </figure>
-        );
-      })}
-    </div>
-  );
-}
-
 function HackathonPanel({ item }) {
   return (
     <article className="card ach-hack">
@@ -66,12 +37,14 @@ function HackathonPanel({ item }) {
       <p className="eyebrow ach-hack__meta">{item.event}</p>
       <h3 className="ach-hack__title">{item.title}</h3>
       <p className="ach-hack__summary">{item.summary}</p>
-      <MediaStrip items={item.media} columns={2} />
+      <Gallery items={item.media} title={item.title} columns={2} />
       <ChipList items={item.tags} />
-      <div className="ach-hack__link">
-        {item.link && <ArrowLink to={item.link.href}>{item.link.label}</ArrowLink>}
-        {item.code && <ArrowLink to={item.code.href}>{item.code.label}</ArrowLink>}
-      </div>
+      {(item.link || item.code) && (
+        <div className="ach-hack__link">
+          {item.link && <ArrowLink to={item.link.href}>{item.link.label}</ArrowLink>}
+          {item.code && <ArrowLink to={item.code.href}>{item.code.label}</ArrowLink>}
+        </div>
+      )}
     </article>
   );
 }
@@ -86,11 +59,13 @@ function PresentationPanel({ item }) {
       <p className="eyebrow ach-hack__meta">{item.event}</p>
       <h3 className="ach-hack__title">{item.title}</h3>
       <p className="ach-hack__summary">{item.summary}</p>
-      <MediaStrip items={item.media} columns={3} />
-      <div className="ach-hack__link">
-        {item.link && <ArrowLink to={item.link.href}>{item.link.label}</ArrowLink>}
-        {item.secondary && <ArrowLink to={item.secondary.to}>{item.secondary.label}</ArrowLink>}
-      </div>
+      <Gallery items={item.media} title={item.title} columns={3} />
+      {(item.link || item.secondary) && (
+        <div className="ach-hack__link">
+          {item.link && <ArrowLink to={item.link.href}>{item.link.label}</ArrowLink>}
+          {item.secondary && <ArrowLink to={item.secondary.to}>{item.secondary.label}</ArrowLink>}
+        </div>
+      )}
     </article>
   );
 }

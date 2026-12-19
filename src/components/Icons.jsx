@@ -67,6 +67,23 @@ const glyphs = {
       <path d="M5 12h14M13 6l6 6-6 6" />
     </g>
   ),
+  chevronLeft: (
+    <g {...stroke}>
+      <path d="M15 18l-6-6 6-6" />
+    </g>
+  ),
+  chevronRight: (
+    <g {...stroke}>
+      <path d="M9 18l6-6-6-6" />
+    </g>
+  ),
+  images: (
+    <g {...stroke}>
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+      <circle cx="8.5" cy="8.5" r="1.5" />
+      <path d="M21 15l-5-5L5 21" />
+    </g>
+  ),
   external: (
     <g {...stroke}>
       <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />

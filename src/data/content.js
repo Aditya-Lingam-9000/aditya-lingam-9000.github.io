@@ -131,7 +131,7 @@ export const bio = [
     ' round at the ',
     { b: 'TrueFoundry Forge-a-thon' },
     ', and placing ',
-    { b: 'Top 8 (88/100)' },
+    { b: 'Top 8 (Score: 88/100)' },
     ' in ',
     { b: 'The India @ 71/100 Challenge' },
     '. Previously, I received a ',
@@ -152,7 +152,7 @@ export const researchInterests = ['Computer Vision', 'Robust Deep Learning under
 export const news = [
   { date: 'Dec 2026', parts: ["Presented the GOOSE-M2F research poster at TechConnect'26 (ResCon 2026), IIT Bombay."] },
   { date: 'Dec 2026', parts: ['Top 14 Finalist at the TrueFoundry Forge-a-thon, Techfest IIT Bombay, with ', { text: 'Payment Run Guard', href: 'https://github.com/Aditya-Lingam-9000/payment-run-guard' }, '.'] },
-  { date: 'Dec 2026', parts: ['Placed Top 8 (88/100) under Maternal & Early Childhood Nutrition in The India @ 71/100 Challenge, Techfest IIT Bombay, with Poshan Clock.'] },
+  { date: 'Dec 2026', parts: ['Placed Top 8 (Score: 88/100) under Maternal & Early Childhood Nutrition in The India @ 71/100 Challenge, Techfest IIT Bombay, with Poshan Clock.'] },
   { date: 'Oct 2026', parts: ['Top 10 Finalist at ', { text: 'Megathon 2026, IIIT Hyderabad', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7516477167237763072/' }, ' for SvaraAI, an accessible Android dining assistant built on Bhashini.'] },
   { date: 'Oct 2026', parts: ['Ranked 33rd among 695 submissions in the ', 'WACV 2027 UPAR Challenge', ' (Track 2: Attribute-based Person Retrieval).'] },
   { date: 'Aug 2026', parts: ['Received the MacBook Pro Award at the ', { text: 'Build for Good Hackathon 2026', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7496968478638329856/' }, ', among the Top 34 of 3,000+ teams, for Satyamev-Bot.'] },
@@ -339,7 +339,7 @@ export const challenges = [
 // Ranked results, in the order shown on the CV. `rank` + `suffix` drive the large ordinal; `context` is optional.
 export const rankings = [
   { rank: '3', suffix: 'rd', place: '3rd Place', event: 'ICRA 2026', badgeKind: 'robotics', name: 'GOOSE 2D Fine-Grained Semantic Segmentation Challenge', metric: '70.08% composite mIoU', note: 'attaining 70.08% official composite mIoU with GOOSE-M2F.' },
-  { prefix: 'Top ', rank: '8', place: 'Top 8 (88/100)', event: 'Techfest, IIT Bombay', badgeKind: 'medical', name: 'The India @ 71/100 Challenge', metric: '88 / 100', note: 'placed Top 8 under Maternal & Early Childhood Nutrition with Poshan Clock (2-member team).' },
+  { prefix: 'Top ', rank: '8', place: 'Top 8 (Score: 88/100)', event: 'Techfest, IIT Bombay', badgeKind: 'medical', name: 'The India @ 71/100 Challenge', metric: 'Score: 88/100', note: 'placed Top 8 under Maternal & Early Childhood Nutrition with Poshan Clock (2-member team).' },
   { prefix: 'Top ', rank: '14', place: 'Top 14 Finalist', event: 'Techfest, IIT Bombay', badgeKind: 'vision', name: 'TrueFoundry Forge-a-thon', metric: 'Finalist', note: 'selected among the Top 14 finalists for Payment Run Guard, an approval-first supplier payment agent on TrueForge.' },
   { rank: '16', suffix: 'th', place: '16th Place', event: 'ECCV 2026', badgeKind: 'vision', name: 'MoCha Challenge', note: 'for cross-site Parkinsonian gait severity prediction using fused BiGRU/MoMask motion representations and biomechanical features.' },
   { rank: '18', suffix: 'th', place: '18th Place', event: 'Deep-Breath 2026 at MICCAI', badgeKind: 'medical', name: 'UUSIVC Challenge', note: 'for multi-organ ultrasound segmentation and diagnostic classification across B-mode images, CEUS clips, and echocardiography video.' },
@@ -377,7 +377,7 @@ export const hackathons = [
   },
   {
     id: 'india-71100-2026',
-    award: 'Top 8 · 88/100',
+    award: 'Top 8 · Score: 88/100',
     event: 'The India @ 71/100 Challenge · Techfest, IIT Bombay · Maternal & Early Child Nutrition',
     date: '16 Dec 2026',
     title: 'Poshan Clock: Closed-Loop Escalation for Child Nutrition',
@@ -392,7 +392,7 @@ export const hackathons = [
       {
         src: 'images/achievements/india71100-ranklist.png',
         alt: 'India at 71/100 leaderboard highlighting Team TM-1F8C4C04F3C with score 88/100 (Top 8)',
-        caption: 'Selection rank list · 88/100',
+        caption: 'Selection rank list · Score: 88/100',
       },
       {
         src: 'images/achievements/india71100-team.jpg',

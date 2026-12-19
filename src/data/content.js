@@ -26,7 +26,7 @@ export const stats = [
   { value: '3rd', label: 'ICRA 2026 GOOSE Challenge' },
   { value: '70.08%', label: 'Composite mIoU, GOOSE-M2F' },
   { value: '4', label: 'International research challenges' },
-  { value: '9.1', label: 'B.Tech CGPA' },
+  { value: '9.2', label: 'B.Tech CGPA' },
 ];
 
 // Three highlighted items on Home. `to` is an internal route or an external URL.
@@ -94,6 +94,7 @@ export const contacts = [
   { icon: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/in/aditya-lingam' },
   { icon: 'scholar', label: 'Google Scholar', href: 'https://scholar.google.com/citations?hl=en&user=WtGwXCwAAAAJ' },
   { icon: 'orcid', label: 'ORCID', href: 'https://orcid.org/0009-0000-7883-6906' },
+  { icon: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/mr.aditya.9573/' },
   { icon: 'file', label: 'CV', href: 'cv.pdf' },
 ];
 
@@ -102,6 +103,7 @@ export const socials = [
   { icon: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/in/aditya-lingam' },
   { icon: 'scholar', label: 'Google Scholar', href: 'https://scholar.google.com/citations?hl=en&user=WtGwXCwAAAAJ' },
   { icon: 'orcid', label: 'ORCID', href: 'https://orcid.org/0009-0000-7883-6906' },
+  { icon: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/mr.aditya.9573/' },
   { icon: 'email', label: 'Email', href: 'mailto:adityalingam9000@gmail.com' },
 ];
 
@@ -110,7 +112,7 @@ export const bio = [
   [
     "Hello, I'm Jyothiradithya Lingam, a second-year B.Tech student in Artificial Intelligence and Machine Learning at ",
     { text: 'Rajiv Gandhi University of Knowledge Technologies, Nuzvid', href: 'https://www.rguktn.ac.in/' },
-    ', where I hold a CGPA of 9.1. My work focuses on computer vision, robust deep learning and medical image analysis.',
+    ', where I hold a CGPA of 9.2. My work focuses on computer vision, robust deep learning and medical image analysis.',
   ],
   [
     'Most of my research has taken shape through international benchmark challenges hosted at ',
@@ -122,15 +124,15 @@ export const bio = [
     '.',
   ],
   [
-    'Beyond research challenges, I enjoy building applied AI systems and presenting my work. On 16 December 2026, I participated in three national finals on the same day at ',
+    'Beyond research challenges, I enjoy building applied AI systems and presenting my work. On 16 December 2026, I competed in three national finals at ',
     { b: 'IIT Bombay' },
     ': presenting GOOSE-M2F at ',
     { b: "TechConnect'26 (ResCon 2026)" },
-    ', reaching the ',
-    { b: 'Top 14 Finalist' },
-    ' round at the ',
+    ', selected among the ',
+    { b: 'Top 14 Finalists' },
+    ' at the ',
     { b: 'TrueFoundry Forge-a-thon' },
-    ', and placing ',
+    ', and achieving ',
     { b: 'Top 8 (Score: 88/100)' },
     ' in ',
     { b: 'The India @ 71/100 Challenge' },
@@ -151,8 +153,8 @@ export const researchInterests = ['Computer Vision', 'Robust Deep Learning under
 // Newest first. Inline segments follow the same format as bio.
 export const news = [
   { date: 'Dec 2026', parts: ["Presented the GOOSE-M2F research poster at TechConnect'26 (ResCon 2026), IIT Bombay."] },
-  { date: 'Dec 2026', parts: ['Top 14 Finalist at the TrueFoundry Forge-a-thon, Techfest IIT Bombay, with ', { text: 'Payment Run Guard', href: 'https://github.com/Aditya-Lingam-9000/payment-run-guard' }, '.'] },
-  { date: 'Dec 2026', parts: ['Placed Top 8 (Score: 88/100) under Maternal & Early Childhood Nutrition in The India @ 71/100 Challenge, Techfest IIT Bombay, with Poshan Clock.'] },
+  { date: 'Dec 2026', parts: ['Selected among the Top 14 Finalists at the TrueFoundry Forge-a-thon, Techfest IIT Bombay, with ', { text: 'Payment Run Guard', href: 'https://github.com/Aditya-Lingam-9000/payment-run-guard' }, '.'] },
+  { date: 'Dec 2026', parts: ['Achieved Top 8 (Score: 88/100) under Maternal & Early Childhood Nutrition in The India @ 71/100 Challenge, Techfest IIT Bombay, with Poshan Clock.'] },
   { date: 'Oct 2026', parts: ['Top 10 Finalist at ', { text: 'Megathon 2026, IIIT Hyderabad', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7516477167237763072/' }, ' for SvaraAI, an accessible Android dining assistant built on Bhashini.'] },
   { date: 'Oct 2026', parts: ['Ranked 33rd among 695 submissions in the ', 'WACV 2027 UPAR Challenge', ' (Track 2: Attribute-based Person Retrieval).'] },
   { date: 'Aug 2026', parts: ['Received the MacBook Pro Award at the ', { text: 'Build for Good Hackathon 2026', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7496968478638329856/' }, ', among the Top 34 of 3,000+ teams, for Satyamev-Bot.'] },
@@ -167,7 +169,7 @@ export const education = [
     title: 'B.Tech in Artificial Intelligence and Machine Learning',
     period: 'Jul 2025 – May 2029',
     institution: 'Rajiv Gandhi University of Knowledge Technologies, IIIT Nuzvid',
-    details: 'CGPA: 9.1/10',
+    details: 'CGPA: 9.2/10',
   },
   {
     title: 'Pre-University Course (PUC)',
@@ -339,8 +341,8 @@ export const challenges = [
 // Ranked results, in the order shown on the CV. `rank` + `suffix` drive the large ordinal; `context` is optional.
 export const rankings = [
   { rank: '3', suffix: 'rd', place: '3rd Place', event: 'ICRA 2026', badgeKind: 'robotics', name: 'GOOSE 2D Fine-Grained Semantic Segmentation Challenge', metric: '70.08% composite mIoU', note: 'attaining 70.08% official composite mIoU with GOOSE-M2F.' },
-  { prefix: 'Top ', rank: '8', place: 'Top 8 (Score: 88/100)', event: 'Techfest, IIT Bombay', badgeKind: 'medical', name: 'The India @ 71/100 Challenge', metric: 'Score: 88/100', note: 'placed Top 8 under Maternal & Early Childhood Nutrition with Poshan Clock (2-member team).' },
-  { prefix: 'Top ', rank: '14', place: 'Top 14 Finalist', event: 'Techfest, IIT Bombay', badgeKind: 'vision', name: 'TrueFoundry Forge-a-thon', metric: 'Finalist', note: 'selected among the Top 14 finalists for Payment Run Guard, an approval-first supplier payment agent on TrueForge.' },
+  { prefix: 'Top ', rank: '8', place: 'Top 8 (Score: 88/100)', event: 'Techfest, IIT Bombay', badgeKind: 'medical', name: 'The India @ 71/100 Challenge', metric: 'Score: 88/100', note: 'achieved Top 8 under Maternal & Early Childhood Nutrition with Poshan Clock (2-member team).' },
+  { prefix: 'Top ', rank: '14', place: 'Top 14 Finalist', event: 'Techfest, IIT Bombay', badgeKind: 'vision', name: 'TrueFoundry Forge-a-thon', metric: 'Finalist', note: 'selected among the Top 14 Finalists for Payment Run Guard, an approval-first supplier payment agent on TrueForge.' },
   { rank: '16', suffix: 'th', place: '16th Place', event: 'ECCV 2026', badgeKind: 'vision', name: 'MoCha Challenge', note: 'for cross-site Parkinsonian gait severity prediction using fused BiGRU/MoMask motion representations and biomechanical features.' },
   { rank: '18', suffix: 'th', place: '18th Place', event: 'Deep-Breath 2026 at MICCAI', badgeKind: 'medical', name: 'UUSIVC Challenge', note: 'for multi-organ ultrasound segmentation and diagnostic classification across B-mode images, CEUS clips, and echocardiography video.' },
   { rank: '33', suffix: 'rd', context: 'of 695 submissions', place: '33rd among 695 Submissions', event: 'WACV 2027', badgeKind: 'vision', name: 'UPAR Challenge', note: 'for cross-domain attribute-based person retrieval across real-world surveillance datasets.' },

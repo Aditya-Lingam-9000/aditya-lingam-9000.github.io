@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import Icon from './Icons';
@@ -6,15 +6,23 @@ import { navLinks, profile } from '../data/content';
 
 function useTheme() {
   const [dark, setDark] = useState(() => document.documentElement.classList.contains('dark'));
+  const isFirstRender = useRef(true);
 
   useEffect(() => {
+    if (isFirstRender.current) {
+      isFirstRender.current = false;
+      return;
+    }
     document.documentElement.classList.toggle('dark', dark);
+  }, [dark]);
+
+  const saveTheme = (next) => {
     try {
-      localStorage.setItem('theme', dark ? 'dark' : 'light');
+      localStorage.setItem('theme', next ? 'dark' : 'light');
     } catch (e) {
       // Storage can be unavailable (private mode); the toggle still works for this visit.
     }
-  }, [dark]);
+  };
 
   // Telegram-style circular reveal from the toggle button using the View Transitions API.
   const toggle = (event) => {
@@ -22,37 +30,40 @@ function useTheme() {
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (reduce || !document.startViewTransition) {
       setDark(next);
+      saveTheme(next);
       return;
     }
 
     const rect = event?.currentTarget?.getBoundingClientRect();
     const x = rect ? rect.left + rect.width / 2 : window.innerWidth - 32;
     const y = rect ? rect.top + rect.height / 2 : 32;
-    // Slight 1.05x buffer ensures the circle clears the farthest corner cleanly without a late stall.
     const endRadius = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y)) * 1.05;
 
+    const html = document.documentElement;
+    html.classList.add('is-theme-vt');
+
     const transition = document.startViewTransition(() => {
-      document.documentElement.classList.toggle('dark', next);
-      try {
-        localStorage.setItem('theme', next ? 'dark' : 'light');
-      } catch (e) {
-        // Ignore storage errors in private mode.
-      }
+      html.classList.toggle('dark', next);
       flushSync(() => setDark(next));
     });
 
     transition.ready.then(() => {
-      document.documentElement.animate(
+      html.animate(
         {
           clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${endRadius}px at ${x}px ${y}px)`],
         },
         {
-          duration: 900,
-          easing: 'cubic-bezier(0.45, 0, 0.55, 1)',
+          duration: 750,
+          easing: 'ease-in-out',
           fill: 'both',
           pseudoElement: '::view-transition-new(root)',
         },
       );
+    });
+
+    transition.finished.finally(() => {
+      html.classList.remove('is-theme-vt');
+      saveTheme(next);
     });
   };
 

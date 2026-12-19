@@ -164,6 +164,10 @@ button.chip:active {
   animation: icon-spin-in 500ms var(--ease-out);
 }
 
+html.is-theme-vt .header__theme svg {
+  animation: none;
+}
+
 @keyframes icon-spin-in {
   from {
     opacity: 0;

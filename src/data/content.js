@@ -94,8 +94,8 @@ export const contacts = [
   { icon: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/in/aditya-lingam' },
   { icon: 'scholar', label: 'Google Scholar', href: 'https://scholar.google.com/citations?hl=en&user=WtGwXCwAAAAJ' },
   { icon: 'orcid', label: 'ORCID', href: 'https://orcid.org/0009-0000-7883-6906' },
-  { icon: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/mr.aditya.9573/' },
   { icon: 'file', label: 'CV', href: 'cv.pdf' },
+  { icon: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/mr.aditya.9573/' },
 ];
 
 export const socials = [
@@ -103,8 +103,8 @@ export const socials = [
   { icon: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/in/aditya-lingam' },
   { icon: 'scholar', label: 'Google Scholar', href: 'https://scholar.google.com/citations?hl=en&user=WtGwXCwAAAAJ' },
   { icon: 'orcid', label: 'ORCID', href: 'https://orcid.org/0009-0000-7883-6906' },
-  { icon: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/mr.aditya.9573/' },
   { icon: 'email', label: 'Email', href: 'mailto:adityalingam9000@gmail.com' },
+  { icon: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/mr.aditya.9573/' },
 ];
 
 // Bio paragraphs. Inline segments: plain strings, { b: 'bold text' } or { text, href }.

@@ -64,19 +64,20 @@ html.motion .timeline__item[data-reveal]:not(.is-revealed)::before {
   transform: scale(0);
 }
 
-/* ---------- Theme switch crossfade ---------- */
+/* ---------- Theme switch circular reveal (View Transitions API) ---------- */
 
-html.theme-transition,
-html.theme-transition *,
-html.theme-transition *::before,
-html.theme-transition *::after {
-  transition:
-    background-color 450ms var(--ease-in-out),
-    color 450ms var(--ease-in-out),
-    border-color 450ms var(--ease-in-out),
-    fill 450ms var(--ease-in-out),
-    stroke 450ms var(--ease-in-out) !important;
-  transition-delay: 0ms !important;
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 9999;
 }
 
 /* ---------- Links ---------- */

@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
+import { flushSync } from 'react-dom';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import Icon from './Icons';
 import { navLinks, profile } from '../data/content';
@@ -15,14 +16,37 @@ function useTheme() {
     }
   }, [dark]);
 
-  // Crossfade every colour for a moment while the theme flips (see motion.css).
-  const timer = useRef(0);
-  const toggle = () => {
-    const html = document.documentElement;
-    html.classList.add('theme-transition');
-    window.clearTimeout(timer.current);
-    timer.current = window.setTimeout(() => html.classList.remove('theme-transition'), 500);
-    setDark((d) => !d);
+  // Telegram-style circular reveal from the toggle button using the View Transitions API.
+  const toggle = (event) => {
+    const next = !dark;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce || !document.startViewTransition) {
+      setDark(next);
+      return;
+    }
+
+    const rect = event?.currentTarget?.getBoundingClientRect();
+    const x = rect ? rect.left + rect.width / 2 : window.innerWidth - 32;
+    const y = rect ? rect.top + rect.height / 2 : 32;
+    const endRadius = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y));
+
+    const transition = document.startViewTransition(() => {
+      document.documentElement.classList.toggle('dark', next);
+      flushSync(() => setDark(next));
+    });
+
+    transition.ready.then(() => {
+      document.documentElement.animate(
+        {
+          clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${endRadius}px at ${x}px ${y}px)`],
+        },
+        {
+          duration: 520,
+          easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+          pseudoElement: '::view-transition-new(root)',
+        },
+      );
+    });
   };
 
   return [dark, toggle];

@@ -3,13 +3,18 @@ import { Link } from 'react-router-dom';
 import Icon from './Icons';
 
 // Anchor that opens off-site links in a new tab and keeps local files (cv.pdf) relative.
+// On mobile, omitting target="_blank" for app-linked domains (e.g. Instagram) lets OS Universal/App Links open the native app.
+const isMobile = () =>
+  typeof navigator !== 'undefined' && /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+
 export function ExtLink({ href, children, className, ...rest }) {
   const external = /^https?:/.test(href);
+  const openInApp = external && isMobile() && /instagram\.com/i.test(href);
   return (
     <a
       href={href}
       className={className}
-      {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+      {...(external && !openInApp ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
       {...rest}
     >
       {children}

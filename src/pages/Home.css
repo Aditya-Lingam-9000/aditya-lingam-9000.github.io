@@ -90,6 +90,10 @@
   margin-top: 16px;
 }
 
+.home-menu-hint {
+  display: none;
+}
+
 /* Profile card */
 
 .home-profile {
@@ -415,7 +419,8 @@ a.home-contact__row:hover .home-contact__icon {
       'statement statement'
       'about about'
       'facts facts'
-      'actions actions';
+      'actions actions'
+      'menu-hint menu-hint';
     column-gap: 16px;
     row-gap: 0;
     align-items: start;
@@ -524,6 +529,30 @@ a.home-contact__row:hover .home-contact__icon {
   .home-top__actions {
     grid-area: actions;
     margin-top: 20px;
+  }
+
+  .home-menu-hint {
+    grid-area: menu-hint;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    justify-self: start;
+    margin-top: 12px;
+    padding: 6px 12px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: var(--bg-alt);
+    color: var(--text-secondary);
+    font-family: var(--font);
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: border-color var(--dur-fast) ease, color var(--dur-fast) ease;
+  }
+
+  .home-menu-hint:hover {
+    border-color: var(--accent);
+    color: var(--navy);
   }
 
   .home-stats {

@@ -72,6 +72,18 @@ function Intro() {
               {hero.secondary.label}
             </Button>
           </div>
+
+          <button
+            type="button"
+            className="home-menu-hint"
+            onClick={() => {
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+              window.dispatchEvent(new CustomEvent('open-mobile-nav'));
+            }}
+          >
+            <Icon name="menu" size={14} />
+            <span>Open menu to explore Research, Achievements &amp; CV</span>
+          </button>
         </div>
 
         <aside className="home-profile" aria-label="Profile">

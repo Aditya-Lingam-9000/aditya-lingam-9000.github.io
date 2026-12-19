@@ -232,15 +232,9 @@
     gap: 8px;
   }
 
-  /* Keep the name; the menu button drops its text label instead. */
-  .header__menu-btn span {
-    display: none;
-  }
-
+  /* Keep the Menu text label visible on small phones too so navigation is obvious. */
   .header__menu-btn {
-    width: 40px;
-    justify-content: center;
-    padding: 0;
+    padding: 0 10px;
   }
 }
 

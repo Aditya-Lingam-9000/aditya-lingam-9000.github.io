@@ -28,10 +28,16 @@ function useTheme() {
     const rect = event?.currentTarget?.getBoundingClientRect();
     const x = rect ? rect.left + rect.width / 2 : window.innerWidth - 32;
     const y = rect ? rect.top + rect.height / 2 : 32;
-    const endRadius = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y));
+    // Slight 1.05x buffer ensures the circle clears the farthest corner cleanly without a late stall.
+    const endRadius = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y)) * 1.05;
 
     const transition = document.startViewTransition(() => {
       document.documentElement.classList.toggle('dark', next);
+      try {
+        localStorage.setItem('theme', next ? 'dark' : 'light');
+      } catch (e) {
+        // Ignore storage errors in private mode.
+      }
       flushSync(() => setDark(next));
     });
 
@@ -41,8 +47,9 @@ function useTheme() {
           clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${endRadius}px at ${x}px ${y}px)`],
         },
         {
-          duration: 520,
-          easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+          duration: 900,
+          easing: 'cubic-bezier(0.45, 0, 0.55, 1)',
+          fill: 'both',
           pseudoElement: '::view-transition-new(root)',
         },
       );
@@ -79,6 +86,12 @@ export default function Navbar() {
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [open]);
+
+  useEffect(() => {
+    const onOpenMenu = () => setOpen(true);
+    window.addEventListener('open-mobile-nav', onOpenMenu);
+    return () => window.removeEventListener('open-mobile-nav', onOpenMenu);
+  }, []);
 
   return (
     <header className="header">

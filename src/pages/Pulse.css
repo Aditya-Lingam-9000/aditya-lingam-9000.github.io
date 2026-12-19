@@ -1,0 +1,151 @@
+.pulse-gate {
+  padding: 72px 0 96px;
+}
+
+.pulse-gate__card {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 28px;
+}
+
+.pulse-gate__title {
+  margin: 10px 0 6px;
+  font-size: 22px;
+}
+
+.pulse-gate__desc {
+  margin: 0 0 18px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.pulse-gate__form {
+  display: flex;
+  gap: 10px;
+}
+
+.pulse-gate__input {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1.5px solid var(--line-strong);
+  border-radius: 4px;
+  background: var(--bg);
+  color: var(--navy);
+  font-family: var(--font);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  text-align: center;
+}
+
+.pulse-gate__input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.pulse-gate__error {
+  margin: 12px 0 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #b91c1c;
+}
+
+.pulse-view {
+  padding: 40px 0 64px;
+}
+
+.pulse-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+}
+
+.pulse-head__title {
+  margin-top: 6px;
+  font-size: clamp(24px, 3.5vw, 32px);
+}
+
+.pulse-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pulse-kpi {
+  padding: 18px 20px;
+}
+
+.pulse-kpi__val {
+  display: block;
+  margin-bottom: 6px;
+  font-size: clamp(26px, 3.5vw, 36px);
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--navy);
+}
+
+.pulse-block {
+  margin-top: 32px;
+}
+
+.pulse-block__title {
+  margin: 0 0 14px;
+  font-size: 18px;
+}
+
+.pulse-sessions {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pulse-session {
+  padding: 14px 18px;
+}
+
+.pulse-session__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-bottom: 10px;
+}
+
+.pulse-session__time {
+  margin-left: auto;
+}
+
+.pulse-session__trail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.pulse-step {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pulse-step__arrow {
+  color: var(--slate);
+  font-size: 12px;
+}
+
+@media (max-width: 760px) {
+  .pulse-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

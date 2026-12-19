@@ -3,12 +3,14 @@ import { Outlet, useLocation } from 'react-router-dom';
 import Navbar from './Navbar';
 import Footer from './Footer';
 import useReveal from './useReveal';
+import usePulse from './usePulse';
 import { navLinks, profile } from '../data/content';
 import './Layout.css';
 
 export default function Layout() {
   const { pathname } = useLocation();
   useReveal(pathname);
+  usePulse(pathname);
 
   useEffect(() => {
     window.scrollTo(0, 0);
